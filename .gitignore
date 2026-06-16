@@ -1,0 +1,14 @@
+# python
+__pycache__/
+*.pyc
+
+# raw data & output
+raw_subtitles/
+subtitles/
+sensebar_urls.md
+sensebar_ai_agent_videos.md
+test_sub*
+
+# legacy scratch scripts (we use build_knowledge_base.py now)
+fetch_videos.py
+download_and_convert.py
